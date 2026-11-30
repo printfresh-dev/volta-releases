@@ -3,12 +3,12 @@
   <channel>
     <title>Volta</title>
     <item>
-      <title>Volta 1.0.5</title>
-      <pubDate>Mon, 30 Nov 2026 15:19:53 -0500</pubDate>
-      <sparkle:version>1.0.5</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <title>Volta 1.0.6</title>
+      <pubDate>Mon, 30 Nov 2026 15:40:16 -0500</pubDate>
+      <sparkle:version>1.0.6</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/printfresh-dev/volta-releases/releases/download/native-v1.0.5/Volta-1.0.5-universal.zip" sparkle:edSignature="rofKv7WXUZdj99+ht72Flu0n+W6Uv5Z9tzgyiGT7zSycoHupHcbG24Wf+hlde7Vct+JeTc03HlQ+fj6yUsKIAQ==" length="12209780" type="application/octet-stream" />
+      <enclosure url="https://github.com/printfresh-dev/volta-releases/releases/download/native-v1.0.6/Volta-1.0.6-universal.zip" sparkle:edSignature="qq5uf7z5ssIOGGuTG0uWPjufAnWxTFiLzh1CPQ/BzXkxYR6Fed0/p4sh2oJaViOCvMle2QxCZ1YwoIR6nQ61CA==" length="12235742" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
